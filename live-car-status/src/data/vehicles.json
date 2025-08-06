@@ -1,0 +1,36 @@
+
+  [
+    {
+      "id": "v-001",
+      "name": "Truck 1",
+      "plate": "ABC-123",
+      "status": "online",
+      "type": "Truck",
+      "location": { "lat": 25.276987, "lng": 55.296249 },
+      "lastUpdated": "2025-07-02T10:30:00Z",
+      "history": [
+        { "lat": 25.2769, "lng": 55.2961, "timestamp": "2025-07-02T09:30:00Z" },
+        { "lat": 25.2750, "lng": 55.2950, "timestamp": "2025-07-02T09:00:00Z" }
+      ],
+      "lastLocationAddress": "Sheikh Zayed Road, Dubai"
+    },
+    {
+      "id": "v-002",
+      "name": "Van 2",
+      "plate": "XYZ-456",
+      "status": "offline",
+      "type": "Van",
+      "location": { "lat": 25.1972, "lng": 55.2744 },
+      "lastUpdated": "2025-07-02T09:50:00Z",
+      "history": [
+        { "lat": 25.2769, "lng": 55.2961, "timestamp": "2025-07-02T09:30:00Z" },
+        { "lat": 25.2750, "lng": 55.2950, "timestamp": "2025-07-02T09:00:00Z" },
+        { "lat": 25.2708, "lng": 55.2892, "timestamp": "2025-07-02T08:45:00Z" },
+        { "lat": 25.2671, "lng": 55.2834, "timestamp": "2025-07-02T08:30:00Z" },
+        { "lat": 25.2630, "lng": 55.2780, "timestamp": "2025-07-02T08:15:00Z" },
+        { "lat": 25.2602, "lng": 55.2750, "timestamp": "2025-07-02T08:00:00Z" }
+        ],
+      "lastLocationAddress": "Downtown Dubai"
+    }
+  ]
+  
